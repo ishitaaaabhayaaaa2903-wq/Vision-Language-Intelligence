@@ -47,13 +47,7 @@ Pretrained checkpoint:
 ### Overall Workflow
 
 The project follows this general workflow:
-
-1. Input image is uploaded through the application.
-2. Image preprocessing is performed using the corresponding model processor.
-3. The selected pretrained vision-language model processes the image.
-4. The model performs either image captioning or visual question answering.
-5. Generated text is displayed through the Gradio interface.
-6. Model outputs and inference times are recorded for comparative analysis.
+![alt text](image.png)
 
 ### BLIP Architecture
 
