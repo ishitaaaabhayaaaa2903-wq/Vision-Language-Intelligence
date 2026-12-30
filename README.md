@@ -1,94 +1,265 @@
-# Vision-Language Intelligence
+# Vision-Language Intelligence: Image Captioning and Visual Question Answering using BLIP and BLIP-2
 
-### Image Captioning and Visual Question Answering using BLIP and BLIP-2
+## 1. Project Overview
 
-## Overview
+Vision-Language Intelligence is a deep learning project that explores the integration of computer vision and natural language processing through pretrained vision-language models.
 
-An interactive vision-language application using pretrained BLIP and BLIP-2 models for image captioning and visual question answering (VQA).
+The project implements and compares two models, **BLIP (Bootstrapping Language-Image Pre-training)** and **BLIP-2**, for two vision-language tasks:
 
-The project compares model outputs, inference time, VQA performance and prediction errors.
+- Image Captioning: Automatically generating natural-language descriptions of images.
+- Visual Question Answering (VQA): Answering natural-language questions based on the visual content of an image.
 
-## Models
+The project includes an interactive Gradio application, experiments using pretrained models, comparative evaluation, inference-time analysis and qualitative error analysis.
 
-- BLIP: Salesforce/blip-image-captioning-base
-- BLIP VQA: Salesforce/blip-vqa-base
-- BLIP-2: Salesforce/blip2-opt-2.7b
+## 2. Key Features
 
-## Features
+- Image caption generation using BLIP and BLIP-2.
+- Visual Question Answering using both models.
+- Interactive Gradio-based application.
+- Comparison of model outputs and inference time.
+- Evaluation using a custom collection of six images and 18 manually designed questions.
+- Analysis of incorrect and uncertain model responses.
+- Visualization of evaluation results.
 
-- Image caption generation
-- Visual question answering
-- BLIP and BLIP-2 model selection
-- Inference time measurement
-- Multi-image evaluation
-- Model comparison and error analysis
-- Interactive Gradio application
+## 3. Models Used
 
-## Project Structure
+### BLIP
 
-- `app.py` - Gradio application
-- `requirements.txt` - Dependencies
-- `dataset/images/` - Evaluation images
-- `notebooks/` - Experiment notebooks
-- `documentation/` - Project documentation
-- `results/` - Evaluation CSV files and graphs
+BLIP (Bootstrapping Language-Image Pre-training) is a vision-language model designed for tasks such as image captioning and visual question answering.
 
-## Installation
+In this project, the following pretrained checkpoints are used:
 
-Create a virtual environment:
+- Image Captioning: `Salesforce/blip-image-captioning-base`
+- Visual Question Answering: `Salesforce/blip-vqa-base`
 
-    python -m venv .venv
+### BLIP-2
+
+BLIP-2 connects a frozen image encoder with a large language model using a lightweight Querying Transformer (Q-Former).
+
+The Q-Former acts as a bridge between visual representations and the language model, allowing visual information to be used for language generation.
+
+Pretrained checkpoint:
+
+- `Salesforce/blip2-opt-2.7b`
+
+## 4. System Architecture and Technical Implementation
+
+### Overall Workflow
+
+The project follows this general workflow:
+
+1. Input image is uploaded through the application.
+2. Image preprocessing is performed using the corresponding model processor.
+3. The selected pretrained vision-language model processes the image.
+4. The model performs either image captioning or visual question answering.
+5. Generated text is displayed through the Gradio interface.
+6. Model outputs and inference times are recorded for comparative analysis.
+
+### BLIP Architecture
+
+BLIP uses image and text representations to support vision-language understanding and generation.
+
+- A visual encoder extracts image features.
+- Text-related components process language information.
+- For captioning, the model generates a textual description.
+- For VQA, the model uses the image and question to generate an answer.
+
+### BLIP-2 Architecture
+
+BLIP-2 uses a more modular architecture consisting of:
+
+- Frozen image encoder for visual feature extraction.
+- Querying Transformer (Q-Former) for extracting relevant visual information.
+- Large language model (OPT-2.7B in this implementation) for language generation.
+
+This architecture connects visual representations with a pretrained language model without requiring the entire model to be trained from scratch.
+
+### Application Interface
+
+The Gradio application provides an interface for selecting a model, uploading an image and performing captioning or visual question answering.
+
+The local Windows application supports BLIP inference on CPU. BLIP-2 experiments are performed separately in Google Colab using a GPU runtime.
+
+## 5. Project Structure
+
+```text
+Vision-Language-Intelligence/
+│
+├── app.py
+├── README.md
+├── requirements.txt
+├── LICENSE
+│
+├── dataset/
+│   └── images/
+│
+├── notebooks/
+│   └── Vision_Language_Intelligence_BLIP_BLIP2.ipynb
+│
+├── results/
+│   ├── caption_results.csv
+│   ├── vqa_results.csv
+│   ├── blip_blip2_comparison.csv
+│   ├── average_inference_time.csv
+│   ├── final_results_summary.csv
+│   ├── error_analysis.csv
+│   └── visualizations/
+│
+└── screenshots/
+    └── Application screenshots
+```
+
+## 6. Installation and Setup
+
+### Requirements
+
+- Python 3.10 or later
+- PyTorch
+- Hugging Face Transformers
+- Gradio
+- Accelerate
+- SentencePiece
+- Pillow
+- Pandas
+- Matplotlib
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/ishitaaaabhayaaaa2903-wq/Vision-Language-Intelligence.git
+cd Vision-Language-Intelligence
+```
+
+### Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
 
 Activate it on Windows:
 
-    .venv\Scripts\activate
+```powershell
+.venv\Scripts\Activate.ps1
+```
 
-Install dependencies:
+### Install Dependencies
 
-    pip install -r requirements.txt
+```bash
+pip install -r requirements.txt
+```
 
-## Run
+## 7. How to Run
 
-    python app.py
+Launch the Gradio application:
 
-Open the local Gradio URL displayed in the terminal.
+```bash
+python app.py
+```
 
-## Evaluation Results
+Open the following address in your browser:
 
-The models were evaluated using six custom AI-generated images and 18 manually designed VQA questions.
+```text
+http://127.0.0.1:7860
+```
 
-| Metric | BLIP | BLIP-2 |
+Upload an image, select the available model and choose the desired task.
+
+**Hardware note:** The local application runs BLIP using CPU inference. BLIP-2 OPT-2.7B requires substantial GPU memory and is demonstrated through the Google Colab notebook using a GPU runtime.
+
+## 8. Experimental Results
+
+Experiments were conducted using six images and 18 manually designed VQA questions.
+
+### Comparative Results
+
+| Evaluation Metric | BLIP | BLIP-2 |
 |---|---:|---:|
-| Images evaluated | 6 | 6 |
-| VQA questions | 18 | 18 |
-| VQA accuracy | 100.00% | 77.78% |
-| Average captioning time | 0.1725 s | 0.3779 s |
-| Average VQA time | 0.0947 s | 0.1733 s |
+| Images Evaluated | 6 | 6 |
+| VQA Questions | 18 | 18 |
+| VQA Accuracy | 100.00% | 77.78% |
+| Average Captioning Time (s) | 0.1725 | 0.3779 |
+| Average VQA Time (s) | 0.0947 | 0.1733 |
 
-The VQA accuracy uses manually curated acceptable answers and substring matching. These are preliminary results on a small synthetic dataset, not general benchmark scores.
+*Note: Inference-time averages exclude the initial warm-up call and are specific to the experimental environment. They should not be interpreted as universal model performance.*
 
-Captioning averages exclude the first inference call to reduce warm-up overhead. Inference times depend on hardware and runtime conditions.
+### Evaluation Methodology
 
-## Technologies
+- Six images were used for qualitative captioning and VQA experiments.
+- Three manually designed questions were prepared for each image.
+- VQA predictions were evaluated against manually curated acceptable answers.
+- A substring-based matching approach was used for calculating accuracy.
+- Incorrect and uncertain responses were manually categorized for error analysis.
 
-Python, PyTorch, Hugging Face Transformers, BLIP, BLIP-2, Gradio, Pandas, Matplotlib and Google Colab.
+### Error Analysis
 
-## Limitations
+The BLIP-2 experiment identified four mismatches:
 
-- Small evaluation dataset.
-- Manually designed questions.
-- Simple answer-matching methodology.
-- Potential hallucinations and inconsistent model responses.
-- BLIP-2 requires substantial GPU memory.
+- Spatial and contextual error: 1
+- Visual attribute errors: 2
+- Non-answer or uncertain response: 1
 
-## Future Work
+These observations highlight challenges involving visual attributes, contextual understanding and answering specific questions.
 
-- Larger public benchmark datasets.
-- Improved semantic evaluation.
-- Hallucination analysis.
-- Quantization and optimized inference.
-- Edge-device deployment.
+### Result Visualizations
 
-## License
+The `results/visualizations/` directory contains:
 
-MIT License.
+- VQA accuracy comparison.
+- Inference-time comparison.
+- BLIP-2 error distribution.
+- Error-category distribution.
+
+## 9. Application Screenshots
+
+The following screenshots demonstrate the interactive application and its outputs.
+
+![Application Screenshot 1](screenshots/Screenshot%202026-12-31%20022959.png)
+
+![Application Screenshot 2](screenshots/Screenshot%202026-12-31%20023048.png)
+
+![Application Screenshot 3](screenshots/Screenshot%202026-12-31%20023132.png)
+
+![Application Screenshot 4](screenshots/Screenshot%202026-12-31%20023218.png)
+
+![Application Screenshot 5](screenshots/Screenshot%202026-12-31%20023300.png)
+
+![Application Screenshot 6](screenshots/Screenshot%202026-12-31%20023324.png)
+
+## 10. Limitations
+
+- Evaluation is based on a small collection of six images.
+- The VQA evaluation uses manually designed questions and curated acceptable answers.
+- Substring-based answer matching does not fully capture semantic equivalence.
+- Both models may produce inaccurate descriptions or hallucinated visual details.
+- BLIP-2 OPT-2.7B requires substantial computational resources for inference.
+
+## 11. Future Improvements
+
+- Evaluate on larger public datasets such as COCO and VQAv2.
+- Incorporate semantic evaluation metrics for captioning and VQA.
+- Explore model quantization and inference optimization.
+- Investigate hallucination detection and reliability.
+- Explore deployment on resource-constrained and edge devices.
+- Extend the system towards more advanced multimodal applications.
+
+## 12. Technologies Used
+
+- Programming Language: Python
+- Deep Learning: PyTorch
+- Vision-Language Models: BLIP, BLIP-2
+- Model Framework: Hugging Face Transformers
+- Application Interface: Gradio
+- Data Analysis: Pandas, Matplotlib
+- Development Environment: VS Code, Google Colab
+- Version Control: Git and GitHub
+
+## 13. Author
+
+**Ishita Bhaya**
+
+M.Tech – Signal Processing and Machine Learning  
+Indian Institute of Technology Kharagpur
+
+---
+
+*This project uses pretrained vision-language models for experimentation and comparative analysis. The models were not trained from scratch as part of this implementation.*
