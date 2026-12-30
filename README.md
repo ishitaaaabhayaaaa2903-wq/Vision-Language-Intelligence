@@ -46,8 +46,39 @@ Pretrained checkpoint:
 
 ### Overall Workflow
 
-The project follows this general workflow:
-![alt text](image.png)
+
+### Overall Workflow
+
+```mermaid
+flowchart TD
+    A["Input Image"] --> B["Image Preprocessing"]
+    B --> C{"Model Selection"}
+
+    C --> D["BLIP"]
+    C --> E["BLIP-2"]
+
+    D --> F["BLIP Vision-Language Processing"]
+    E --> G["Frozen Image Encoder"]
+    G --> H["Q-Former"]
+    H --> I["OPT-2.7B Language Model"]
+
+    F --> J{"Task Selection"}
+    I --> K{"Task Selection"}
+
+    J --> L["Image Captioning"]
+    J --> M["Visual Question Answering"]
+    K --> N["Image Captioning"]
+    K --> O["Visual Question Answering"]
+
+    L --> P["Generated Caption"]
+    M --> Q["Generated Answer"]
+    N --> P
+    O --> Q
+
+    P --> R["Gradio Interface"]
+    Q --> R
+```
+
 
 ### BLIP Architecture
 
