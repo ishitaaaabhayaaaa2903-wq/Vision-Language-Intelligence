@@ -1,0 +1,19 @@
+Image,Question,BLIP-2 Answer,Inference Time (s)
+Airliner Soaring Above the Clouds-6.png,What type of vehicle is in the image?,A passenger jet,0.1811065673828125
+Airliner Soaring Above the Clouds-6.png,What is below the aircraft?,The engine,0.1560680866241455
+Airliner Soaring Above the Clouds-6.png,What color is the aircraft?,Blue,0.1308612823486328
+Cheerful Urban Cyclist in Motion-3.png,What is the person riding?,A woman on a bike,0.23595881462097168
+Cheerful Urban Cyclist in Motion-3.png,What color is the bicycle?,Black,0.11572575569152832
+Cheerful Urban Cyclist in Motion-3.png,What is the person wearing on their head?,A helmet,0.14971232414245605
+Happy Golden Retriever in the Park-1.png,What animal is in the image?,Golden retriever,0.1824936866760254
+Happy Golden Retriever in the Park-1.png,What is the dog doing with its tongue?,It's licking its lips,0.2466742992401123
+Happy Golden Retriever in the Park-1.png,What is the dog sitting on?,The grass,0.1503140926361084
+Hiker’s Trail to Snowy Peaks-4.png,What is the person doing?,hiking,0.1312119960784912
+Hiker’s Trail to Snowy Peaks-4.png,What color is the person's jacket?,Red,0.11694979667663574
+Hiker’s Trail to Snowy Peaks-4.png,What is visible in the background?,The mountains,0.1541736125946045
+Red BMTC Bus at City Intersection-5.png,What type of vehicle is shown?,Bus,0.1271357536315918
+Red BMTC Bus at City Intersection-5.png,What color is the bus?,Red,0.12099504470825195
+Red BMTC Bus at City Intersection-5.png,What is the bus driving across?,The bus is driving across the street,0.3033909797668457
+Tabby Cat in Sunlit Window Garden-2.png,What animal is shown?,a cat,0.1523590087890625
+Tabby Cat in Sunlit Window Garden-2.png,What color are the animal's eyes?,It depends on the breed,0.2513313293457031
+Tabby Cat in Sunlit Window Garden-2.png,Where is the animal resting?,On the window sill,0.21231341361999512

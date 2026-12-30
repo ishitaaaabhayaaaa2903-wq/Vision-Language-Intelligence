@@ -1,0 +1,7 @@
+image,model,question,answer,inference_time
+golden_retriever,BLIP,Is the dog's tongue out?,yes,0.19057989120483398
+golden_retriever,BLIP,Is there a lake behind the dog?,yes,0.19220352172851562
+golden_retriever,BLIP,What colour is the dog's collar?,red,0.17589688301086426
+golden_retriever,BLIP-2,Is the dog's tongue out?,"No, the dog is not licking its tongue",0.31910037994384766
+golden_retriever,BLIP-2,Is there a lake behind the dog?,"No, the dog is sitting on the grass",0.32623863220214844
+golden_retriever,BLIP-2,What colour is the dog's collar?,It depends on the dog,0.21417975425720215

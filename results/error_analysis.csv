@@ -1,0 +1,4 @@
+image,question,ground_truth,BLIP_answer,BLIP2_answer,BLIP_correct,BLIP2_correct
+golden_retriever,Is the dog's tongue out?,Yes,Yes,No,True,False
+golden_retriever,Is there a lake behind the dog?,Yes,Yes,No,True,False
+golden_retriever,What colour is the dog's collar?,Light brown,Red,It depends on the dog.,False,False

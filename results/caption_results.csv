@@ -1,0 +1,3 @@
+image,model,caption,inference_time
+golden_retriever,BLIP,a dog sitting on the grass near a lake,0.41753077507019043
+golden_retriever,BLIP-2,a golden retriever sitting on the grass near a lake,0.39162468910217285

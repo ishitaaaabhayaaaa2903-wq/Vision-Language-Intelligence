@@ -1,0 +1,9 @@
+torch
+torchvision
+transformers
+gradio>=6.0
+Pillow
+accelerate
+sentencepiece
+pandas
+matplotlib

@@ -1,0 +1,19 @@
+image,question,BLIP_answer,inference_time
+Airliner Soaring Above the Clouds-6.png,What type of vehicle is in the image?,airplane,0.15001845359802246
+Airliner Soaring Above the Clouds-6.png,What is below the aircraft?,clouds,0.12748169898986816
+Airliner Soaring Above the Clouds-6.png,What color is the aircraft?,white,0.10780143737792969
+Cheerful Urban Cyclist in Motion-3.png,What is the person riding?,bike,0.08961963653564453
+Cheerful Urban Cyclist in Motion-3.png,What color is the bicycle?,red,0.10850048065185547
+Cheerful Urban Cyclist in Motion-3.png,What is the person wearing on their head?,helmet,0.09230232238769531
+Happy Golden Retriever in the Park-1.png,What animal is in the image?,dog,0.08342242240905762
+Happy Golden Retriever in the Park-1.png,What is the dog doing with its tongue?,panting,0.08474230766296387
+Happy Golden Retriever in the Park-1.png,What is the dog sitting on?,grass,0.08300161361694336
+Hiker’s Trail to Snowy Peaks-4.png,What is the person doing?,hiking,0.0847768783569336
+Hiker’s Trail to Snowy Peaks-4.png,What color is the person's jacket?,red,0.08144927024841309
+Hiker’s Trail to Snowy Peaks-4.png,What is visible in the background?,mountains,0.0809018611907959
+Red BMTC Bus at City Intersection-5.png,What type of vehicle is shown?,bus,0.08138561248779297
+Red BMTC Bus at City Intersection-5.png,What color is the bus?,red,0.08452129364013672
+Red BMTC Bus at City Intersection-5.png,What is the bus driving across?,street,0.0821075439453125
+Tabby Cat in Sunlit Window Garden-2.png,What animal is shown?,cat,0.0828549861907959
+Tabby Cat in Sunlit Window Garden-2.png,What color are the animal's eyes?,green,0.08177399635314941
+Tabby Cat in Sunlit Window Garden-2.png,Where is the animal resting?,window sill,0.1178138256072998

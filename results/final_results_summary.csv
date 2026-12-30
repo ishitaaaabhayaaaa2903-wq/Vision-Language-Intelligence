@@ -1,0 +1,6 @@
+Metric,BLIP,BLIP-2
+Images Evaluated,6,6
+VQA Questions,18,18
+VQA Accuracy,100.00%,77.78%
+Average Captioning Time (s),0.1725,0.3779
+Average VQA Time (s),0.0947,0.1733

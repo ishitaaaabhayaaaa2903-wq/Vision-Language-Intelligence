@@ -1,0 +1,19 @@
+Image,Question,BLIP Answer,BLIP Time (s),BLIP-2 Answer,BLIP-2 Time (s),Ground Truth,BLIP Correct,BLIP-2 Correct,BLIP Semantic Correct,BLIP-2 Semantic Correct
+Airliner Soaring Above the Clouds-6.png,What type of vehicle is in the image?,airplane,0.1500184535980224,A passenger jet,0.1811065673828125,airplane,True,False,True,True
+Airliner Soaring Above the Clouds-6.png,What is below the aircraft?,clouds,0.1274816989898681,The engine,0.1560680866241455,clouds,True,False,True,False
+Airliner Soaring Above the Clouds-6.png,What color is the aircraft?,white,0.1078014373779296,Blue,0.1308612823486328,white,True,False,True,False
+Cheerful Urban Cyclist in Motion-3.png,What is the person riding?,bike,0.0896196365356445,A woman on a bike,0.2359588146209716,bike,True,False,True,True
+Cheerful Urban Cyclist in Motion-3.png,What color is the bicycle?,red,0.1085004806518554,Black,0.1157257556915283,red,True,False,True,False
+Cheerful Urban Cyclist in Motion-3.png,What is the person wearing on their head?,helmet,0.0923023223876953,A helmet,0.149712324142456,helmet,True,False,True,True
+Happy Golden Retriever in the Park-1.png,What animal is in the image?,dog,0.0834224224090576,Golden retriever,0.1824936866760254,dog,True,False,True,True
+Happy Golden Retriever in the Park-1.png,What is the dog doing with its tongue?,panting,0.0847423076629638,It's licking its lips,0.2466742992401123,panting,True,False,True,True
+Happy Golden Retriever in the Park-1.png,What is the dog sitting on?,grass,0.0830016136169433,The grass,0.1503140926361084,grass,True,False,True,True
+Hiker’s Trail to Snowy Peaks-4.png,What is the person doing?,hiking,0.0847768783569336,hiking,0.1312119960784912,hiking,True,True,True,True
+Hiker’s Trail to Snowy Peaks-4.png,What color is the person's jacket?,red,0.081449270248413,Red,0.1169497966766357,red,True,True,True,True
+Hiker’s Trail to Snowy Peaks-4.png,What is visible in the background?,mountains,0.0809018611907959,The mountains,0.1541736125946045,mountains,True,False,True,True
+Red BMTC Bus at City Intersection-5.png,What type of vehicle is shown?,bus,0.0813856124877929,Bus,0.1271357536315918,bus,True,True,True,True
+Red BMTC Bus at City Intersection-5.png,What color is the bus?,red,0.0845212936401367,Red,0.1209950447082519,red,True,True,True,True
+Red BMTC Bus at City Intersection-5.png,What is the bus driving across?,street,0.0821075439453125,The bus is driving across the street,0.3033909797668457,street,True,False,True,True
+Tabby Cat in Sunlit Window Garden-2.png,What animal is shown?,cat,0.0828549861907959,a cat,0.1523590087890625,cat,True,False,True,True
+Tabby Cat in Sunlit Window Garden-2.png,What color are the animal's eyes?,green,0.0817739963531494,It depends on the breed,0.2513313293457031,green,True,False,True,False
+Tabby Cat in Sunlit Window Garden-2.png,Where is the animal resting?,window sill,0.1178138256072998,On the window sill,0.2123134136199951,window sill,True,False,True,True

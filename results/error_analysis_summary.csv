@@ -1,0 +1,5 @@
+Image,Question,BLIP-2 Prediction,Expected Answer,Error Category
+Airliner,What is below the aircraft?,The engine,Clouds,Spatial / Contextual Error
+Airliner,What color is the aircraft?,Blue,White,Visual Attribute Error
+Cyclist,What color is the bicycle?,Black,Red,Visual Attribute Error
+Cat,What color are the animal's eyes?,It depends on the breed,Green,Non-answer / Uncertain Response

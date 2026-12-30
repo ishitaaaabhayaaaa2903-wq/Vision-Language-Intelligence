@@ -1,0 +1,9 @@
+image,model,task,output,inference_time,question
+golden_retriever,BLIP,Captioning,a dog sitting on the grass near a lake,0.41753077507019043,
+golden_retriever,BLIP,VQA,yes,0.19057989120483398,Is the dog's tongue out?
+golden_retriever,BLIP,VQA,yes,0.19220352172851562,Is there a lake behind the dog?
+golden_retriever,BLIP,VQA,red,0.17589688301086426,What colour is the dog's collar?
+golden_retriever,BLIP-2,Captioning,a golden retriever sitting on the grass near a lake,0.39162468910217285,
+golden_retriever,BLIP-2,VQA,"No, the dog is not licking its tongue",0.31910037994384766,Is the dog's tongue out?
+golden_retriever,BLIP-2,VQA,"No, the dog is sitting on the grass",0.32623863220214844,Is there a lake behind the dog?
+golden_retriever,BLIP-2,VQA,It depends on the dog,0.21417975425720215,What colour is the dog's collar?
